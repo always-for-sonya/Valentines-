@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine for Sonya 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: 'Comic Sans MS', cursive;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    /* MAIN CARD */
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        width: 380px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+        position: relative;
+        z-index: 2;
+    }
+
+    h1 {
+        color: #ff4d6d;
+        margin-bottom: 30px;
+    }
+
+    button {
+        padding: 12px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+    }
+
+    #yesBtn {
+        background: #ff4d6d;
+        color: white;
+        margin-right: 60px;
+    }
+
+    #noBtn {
+        background: #999;
+        color: white;
+        position: fixed;
+        top: 55%;
+        left: 55%;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .message {
+        margin-top: 25px;
+        color: #ff4d6d;
+        font-size: 18px;
+    }
+
+    /* OVERLAY PAGE */
+    .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.7);
+        overflow-y: auto;
+        padding: 40px;
+        display: none;
+        z-index: 5;
+    }
+
+    .bigCard {
+        background: white;
+        max-width: 800px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 20px;
+        color: #ff4d6d;
+        line-height: 1.8;
+    }
+
+    .bigCard h2 {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- FIRST & SECOND PAGE -->
+<div class="card" id="mainCard">
+    <h1>Will you be my Valentine, Sonya? 💖</h1>
+
+    <div style="margin-bottom: 20px;">
+        <button id="yesBtn">Yes 💕</button>
+        <button id="noBtn">No 🙄</button>
+    </div>
+
+    <div class="message hidden" id="message">
+        So… you said YES 🥺💗<br><br>
+        I knew it.<br>
+        You make my heart feel safe and excited at the same time.<br>
+        I promise to annoy you a little, care for you a lot,<br>
+        and choose you — every single day. ❤️
+    </div>
+
+    <div class="hidden" id="curiousArea">
+        <button style="margin-top:15px; background:#ff85a2; color:white;">
+            Tap if you’re curious 👀💌
+        </button>
+    </div>
+</div>
+
+<!-- THIRD PAGE -->
+<div class="overlay" id="reasonsPage">
+    <div class="bigCard">
+        <h2>
+            You always ask me why I love you na…<br>
+            so here are the reasons ❤️
+        </h2>
+
+        <div>
+1. Your eyes<br>
+2. Your smile<br>
+3. Your hair<br>
+4. Your laugh<br>
+5. Your shyness<br>
+6. Your kindness<br>
+7. Your voice<br>
+8. Your care<br>
+9. Your honesty<br>
+10. Your innocence<br>
+11. Your maturity<br>
+12. Your understanding<br>
+13. Your patience<br>
+14. Your warmth<br>
+15. Your comfort<br>
+16. Your calmness<br>
+17. Your energy<br>
+18. Your positivity<br>
+19. Your loyalty<br>
+20. Your respect<br>
+21. Your nature<br>
+22. Your soul<br>
+23. Your heart<br>
+24. Your trust<br>
+25. Your presence<br>
+26. Your support<br>
+27. Your strength<br>
+28. Your softness<br>
+29. Your confidence<br>
+30. Your simplicity<br>
+31. Your habits<br>
+32. Your reactions<br>
+33. Your expressions<br>
+34. Your emotions<br>
+35. Your affection<br>
+36. Your care in silence<br>
+37. Your effort<br>
+38. Your consistency<br>
+39. Your love<br>
+40. Your warmth again<br>
+41. Your smile when happy<br>
+42. Your smile when sad<br>
+43. Your honesty in pain<br>
+44. Your belief in us<br>
+45. Your forgiveness<br>
+46. Your understanding silences<br>
+47. Your emotional strength<br>
+48. Your respect for feelings<br>
+49. Your loyalty in actions<br>
+50. Your comfort<br>
+51. Your way of listening<br>
+52. Your encouragement<br>
+53. Your motivation<br>
+54. Your patience with me<br>
+55. Your calm in chaos<br>
+56. Your excitement<br>
+57. Your dreams<br>
+58. Your goals<br>
+59. Your care when I’m low<br>
+60. Your happiness<br>
+61. Your presence in my life<br>
+62. Your support in silence<br>
+63. Your trust in me<br>
+64. Your warmth on cold days<br>
+65. Your love in small things<br>
+66. Your attention<br>
+67. Your time<br>
+68. Your efforts<br>
+69. Your sweetness<br>
+70. Your affection<br>
+71. Your way of staying<br>
+72. Your way of choosing<br>
+73. Your way of loving<br>
+74. Your way of caring<br>
+75. Your way of existing<br>
+76. Your way of understanding<br>
+77. Your way of smiling<br>
+78. Your way of being you<br>
+79. Your imperfections<br>
+80. Your uniqueness<br>
+81. Your presence in my prayers<br>
+82. Your place in my heart<br>
+83. Your memories<br>
+84. Your comfort zone<br>
+85. Your emotional warmth<br>
+86. Your patience<br>
+87. Your strength<br>
+88. Your softness<br>
+89. Your peace<br>
+90. Your magic<br>
+91. The way you make life better<br>
+92. The way you make love feel safe<br>
+93. The way you make me stronger<br>
+94. The way you make me smile<br>
+95. The way you make moments special<br>
+96. The way you make me feel chosen<br>
+97. The way you make me feel loved<br>
+98. The way you make me feel enough<br>
+99. The way you make me feel home<br>
+100. Because you are YOU ❤️<br><br>
+
+<strong>Love you 3000 ❤️</strong><br>
+<strong>I will always be there.</strong>
+        </div>
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const message = document.getElementById("message");
+    const curiousArea = document.getElementById("curiousArea");
+    const mainCard = document.getElementById("mainCard");
+    const reasonsPage = document.getElementById("reasonsPage");
+
+    // Move NO button but keep it on screen
+    noBtn.addEventListener("mouseover", () => {
+        const maxX = window.innerWidth - noBtn.offsetWidth - 20;
+        const maxY = window.innerHeight - noBtn.offsetHeight - 20;
+
+        const x = Math.random() * maxX;
+        const y = Math.random() * maxY;
+
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+    });
+
+    yesBtn.addEventListener("click", () => {
+        message.classList.remove("hidden");
+        curiousArea.classList.remove("hidden");
+    });
+
+    curiousArea.addEventListener("click", () => {
+        mainCard.style.display = "none";
+        reasonsPage.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
